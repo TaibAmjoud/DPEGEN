@@ -149,6 +149,13 @@
               >Performance énergétique et climatique &nbsp;</span
             >
           </div>
+		  <div class="pdf24_01" style="left: 12.313em; top: 23.0723em">
+            <span
+              class="pdf24_39 pdf24_40 pdf24_35"
+              style="word-spacing: 0.0018em"
+              >logement extrêmement performant &nbsp;</span
+            >
+          </div>
           <!-- ETIQUETTE_ENERGIE -->
           <div class="pdf24_01" style="left: 39.8325em; top: 32.2905em">
             <span class="pdf24_53 pdf24_14 pdf24_54">50</span
@@ -314,7 +321,7 @@
               class="pdf24_71 pdf24_23 pdf24_24"
               style="word-spacing: 1.1353em"
               >entre </span
-            ><span class="pdf24_72 pdf24_14 pdf24_73">2610€ &nbsp;</span>
+            ><span class="pdf24_72 pdf24_14 pdf24_73">{{couts.fourchetteBasse}}€ &nbsp;</span>
           </div>
           <div class="pdf24_01" style="left: 25.008em; top: 52.2384em">
             <span class="pdf24_71 pdf24_23 pdf24_12">et &nbsp;</span>
@@ -325,7 +332,7 @@
             >
           </div>
           <div class="pdf24_01" style="left: 26.815em; top: 50.9493em">
-            <span class="pdf24_72 pdf24_14 pdf24_73">3580€ &nbsp;</span>
+            <span class="pdf24_72 pdf24_14 pdf24_73">{{couts.fourchetteHaute}}€ &nbsp;</span>
           </div>
           <div class="pdf24_01" style="left: 14.9622em; top: 54.5975em">
             <span
@@ -378,14 +385,21 @@
               style="word-spacing: 0.004em"
               >tel : </span
             ><span class="pdf24_19 pdf24_11 pdf24_12" style="word-spacing: 0em"
-              >02 88 22 33 09 &nbsp;</span
+              >{{diagnostiqueur.telephone}} &nbsp;</span
             >
           </div>
           <div class="pdf24_01" style="left: 3.1339em; top: 62.4614em">
             <span
               class="pdf24_19 pdf24_11 pdf24_80"
               style="word-spacing: 0.0053em"
-              >12 grande rue, &nbsp;</span
+              >{{diagnostiqueur.adresse}} &nbsp;</span
+            >
+          </div>
+		  <div class="pdf24_01" style="left: 3.1339em; top: 63.3614em">
+            <span
+              class="pdf24_19 pdf24_11 pdf24_15"
+              style="word-spacing: 0.0009em"
+              >{{diagnostiqueur.postal}} &nbsp;</span
             >
           </div>
           <div class="pdf24_01" style="left: 17.9751em; top: 62.4614em">
@@ -393,7 +407,7 @@
               >email : </span
             ><a href="mailto:Pierre@pm-diagnostics.fr" target="_blank"
               ><span class="pdf24_19 pdf24_11 pdf24_64"
-                >Pierre@pm-diagnostics.fr &nbsp;</span
+                >{{diagnostiqueur.email}} &nbsp;</span
               ></a
             >
           </div>
@@ -403,7 +417,7 @@
               style="word-spacing: 0.0003em"
               >n° de certiﬁcation : </span
             ><span class="pdf24_19 pdf24_11 pdf24_12" style="word-spacing: 0em"
-              >FR410230 49 &nbsp;</span
+              >{{diagnostiqueur.numeroCertification}} &nbsp;</span
             >
           </div>
           <div class="pdf24_01" style="left: 17.9751em; top: 64.2614em">
@@ -414,18 +428,14 @@
             ><span
               class="pdf24_19 pdf24_11 pdf24_82"
               style="word-spacing: 0.0089em"
-              >CERTIF 311 &nbsp;</span
+              >{{diagnostiqueur.organismeCertification}} &nbsp;</span
             >
           </div>
-          <div class="pdf24_01" style="left: 33.5069em; top: 61.6442em">
-            <span class="pdf24_83 pdf24_14 pdf24_84">LOGO &nbsp;</span>
-          </div>
-          <div class="pdf24_01" style="left: 3.1339em; top: 63.3614em">
-            <span
-              class="pdf24_19 pdf24_11 pdf24_15"
-              style="word-spacing: 0.0009em"
-              >44000 Nantes &nbsp;</span
-            >
+          <div class="pdf24_01" style="left: 30.5069em; top: 58.6442em; width: 5.75em">
+            <span class="pdf24_83 pdf24_14 pdf24_84"><img
+              src="assets/Energyco-logo.png"
+              style="width: 100%; height: auto;"
+            /> &nbsp;</span>
           </div>
           <div class="pdf24_01" style="left: 3.1339em; top: 64.2614em">
             <span
@@ -435,7 +445,7 @@
             ><span
               class="pdf24_19 pdf24_11 pdf24_81"
               style="word-spacing: 0.0004em"
-              >Pierre Martin &nbsp;</span
+              >{{diagnostiqueur.nom}} &nbsp;</span
             >
           </div>
         </div>

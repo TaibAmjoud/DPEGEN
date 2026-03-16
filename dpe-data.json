@@ -29,28 +29,29 @@
   },
 
   "diagnostiqueur": {
-    "entreprise": "PM Diagnostics",
-    "adresse": "12 grande rue, 44000 Nantes",
-    "nom": "Pierre Martin",
-    "telephone": "02 88 22 33 09",
-    "email": "Pierre@pm-diagnostics.fr",
-    "numeroCertification": "FR410230 49",
-    "organismeCertification": "CERTIF 311",
-    "logo": "logo-diagnostiqueur.png"
+    "entreprise": "ENERGYCO",
+    "adresse": "149 AVENUE DU MAINE, ",
+    "postal":"75014 PARIS",
+    "nom": "Mathias GRANDELAUDE",
+    "telephone": "07 88 22 33 09",
+    "email": "contact@energyco.fr",
+    "numeroCertification": "24629623",
+    "organismeCertification": "BUREAU VERITAS",
+    "logo": "Energyco-logo.png"
   },
 
   "performance": {
-    "classeEnergie": "C",
+    "classeEnergie": "F",
     "classeGES": "D",
-    "consommationEnergiePrimaire": 230,
+    "consommationEnergiePrimaire": 110,
     "emissionsCO2": 60,
     "emissionsCO2Totales": 7569,
     "equivalentKmVoiture": 39222
   },
 
   "couts": {
-    "fourchetteBasse": 2610,
-    "fourchetteHaute": 3580,
+    "fourchetteBasse": 2600,
+    "fourchetteHaute": 3500,
     "anneeReference": 2021
   },
 
