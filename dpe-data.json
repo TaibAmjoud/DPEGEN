@@ -1,0 +1,310 @@
+{
+  "dpe": {
+    "numero": "2D20210532",
+    "dateEtablissement": "12/07/2021",
+    "dateValidite": "11/07/2030",
+    "methodeCalcul": "3CL-DPE 2021",
+    "logiciel": "LILICIEL Diagnostics v4",
+    "dateVisite": "12/07/2021"
+  },
+
+  "bien": {
+    "adresse": "42 avenue de la Republique, 44000 Nantes",
+    "typeBien": "maison individuelle",
+    "anneeConstruction": 2003,
+    "surfaceHabitable": 150,
+    "nombreNiveaux": 2,
+    "hauteurSousPlafond": 2.50,
+    "nbLogements": 1,
+    "departement": "44",
+    "altitude": 12,
+    "invariantFiscal": "1234567890",
+    "parcellecadastrale": "000AN0055",
+    "photoBien": "photo-bien.jpg"
+  },
+
+  "proprietaire": {
+    "nom": "Jean Dupont",
+    "adresse": "place de la Mairie, 44000 Nantes"
+  },
+
+  "diagnostiqueur": {
+    "entreprise": "PM Diagnostics",
+    "adresse": "12 grande rue, 44000 Nantes",
+    "nom": "Pierre Martin",
+    "telephone": "02 88 22 33 09",
+    "email": "Pierre@pm-diagnostics.fr",
+    "numeroCertification": "FR410230 49",
+    "organismeCertification": "CERTIF 311",
+    "logo": "logo-diagnostiqueur.png"
+  },
+
+  "performance": {
+    "classeEnergie": "A",
+    "classeGES": "D",
+    "consommationEnergiePrimaire": 216,
+    "emissionsCO2": 50,
+    "emissionsCO2Totales": 7569,
+    "equivalentKmVoiture": 39222
+  },
+
+  "couts": {
+    "fourchetteBasse": 2610,
+    "fourchetteHaute": 3580,
+    "anneeReference": 2021
+  },
+
+  "deperditions": {
+    "toiture": 34,
+    "plancherBas": 20,
+    "murs": 9,
+    "ventilation": 17,
+    "portesEtFenetres": 12,
+    "pontsThermiques": 8
+  },
+
+  "isolation": {
+    "global": "MOYENNE",
+    "details": {
+      "murs": {
+        "niveau": "bonne",
+        "description": "Murs nord, ouest, sud en blocs de beton pleins donnant sur l'exterieur, avec isolation interieure.",
+        "descriptionSecondaire": "Mur est en blocs de beton pleins donnant sur un garage, sans isolation."
+      },
+      "plancherBas": {
+        "niveau": "moyenne",
+        "description": "Plancher bois sur solives metalliques donnant sur vide sanitaire, isolation inconnue."
+      },
+      "toiture": {
+        "niveau": "insuffisante",
+        "description": "Combles amenages sous rampant donnant sur l'exterieur, sans isolation."
+      },
+      "portesEtFenetres": {
+        "niveau": "moyenne",
+        "description": [
+          "Porte bois opaque pleine.",
+          "Fenetres battantes PVC, simple vitrage et volets roulants PVC.",
+          "Portes-fenetres battantes avec soubassement PVC, double vitrage et volets roulants PVC."
+        ]
+      }
+    }
+  },
+
+  "ventilation": {
+    "description": "Ventilation naturelle par conduits et VMC simple flux."
+  },
+
+  "confortEte": {
+    "niveau": "INSUFFISANT",
+    "caracteristiques": [
+      "bonne inertie du logement",
+      "logement traversant"
+    ],
+    "recommandations": [
+      "Equipez les fenetres de votre logement de volets exterieurs ou brise-soleil.",
+      "Faites isoler la toiture de votre logement."
+    ]
+  },
+
+  "energiesRenouvelables": {
+    "presente": false,
+    "description": "Ce logement n'est pas encore equipe de systemes de production d'energies renouvelables."
+  },
+
+  "consommations": [
+    {
+      "usage": "chauffage",
+      "energie": "fioul",
+      "consommationPrimaire": 22500,
+      "consommationFinale": 22500,
+      "coutBas": 1740,
+      "coutHaut": 2370,
+      "pourcentage": 67
+    },
+    {
+      "usage": "eau chaude sanitaire",
+      "energie": "electrique",
+      "consommationPrimaire": 8625,
+      "consommationFinale": 3750,
+      "coutBas": 750,
+      "coutHaut": 1030,
+      "pourcentage": 29
+    },
+    {
+      "usage": "refroidissement",
+      "energie": "",
+      "consommationPrimaire": 0,
+      "consommationFinale": 0,
+      "coutBas": 0,
+      "coutHaut": 0,
+      "pourcentage": 0
+    },
+    {
+      "usage": "eclairage",
+      "energie": "electrique",
+      "consommationPrimaire": 690,
+      "consommationFinale": 300,
+      "coutBas": 60,
+      "coutHaut": 90,
+      "pourcentage": 2
+    },
+    {
+      "usage": "auxiliaires",
+      "energie": "electrique",
+      "consommationPrimaire": 690,
+      "consommationFinale": 300,
+      "coutBas": 60,
+      "coutHaut": 90,
+      "pourcentage": 2
+    }
+  ],
+
+  "consommationTotale": {
+    "primaire": 32505,
+    "finale": 26850
+  },
+
+  "recommandationsUsage": {
+    "temperatureHiver": 19,
+    "economieHiver": { "pourcentage": 16, "montant": 392 },
+    "temperatureEte": 28,
+    "consommationEauChaude": 132,
+    "economieEau": { "pourcentage": 29, "montant": 363, "litresEconomises": 54 },
+    "nbPersonnes": "2-3"
+  },
+
+  "equipements": {
+    "chauffage": {
+      "description": "Chaudiere fioul standard installee entre 1991 et 2015 sur radiateurs a eau chaude (systeme individuel).",
+      "avertissement": "Cheminee a foyer ouvert : son utilisation, meme occasionnelle, est source de gaspillage energetique et presente de forts impacts sur la qualite de l'air."
+    },
+    "eauChaudeSanitaire": {
+      "description": "Ballon electrique a accumulation vertical, avec ballon separe (systeme individuel)."
+    },
+    "climatisation": {
+      "description": "Sans objet"
+    },
+    "ventilation": {
+      "description": "VMC simple flux autoreglable installee avant 1982."
+    },
+    "pilotage": {
+      "description": "Absence de dispositif de pilotage."
+    }
+  },
+
+  "entretien": [
+    {
+      "equipement": "ventilation",
+      "actions": [
+        "Ne pas obstruer les entrees d'air. Les nettoyer a l'aide d'un chiffon sec - 1 fois par an",
+        "Nettoyer les bouches d'extraction - tous les 2 ans",
+        "Entretien des conduits par un professionnel - tous les 3 a 5 ans",
+        "Aerer les pieces 5 minutes par jour, fenetres grandes ouvertes."
+      ]
+    },
+    {
+      "equipement": "chaudiere",
+      "actions": [
+        "Entretien obligatoire par un professionnel - 1 fois par an",
+        "Programmer la temperature de chauffage en fonction de votre presence. Baisser la temperature la nuit."
+      ]
+    },
+    {
+      "equipement": "radiateurs",
+      "actions": ["Depoussierer les radiateurs regulierement."]
+    },
+    {
+      "equipement": "circuit de chauffage",
+      "actions": [
+        "Faire desembouer le circuit de chauffage par un professionnel - tous les 10 ans",
+        "Veiller au bon equilibrage de l'installation de chauffage."
+      ]
+    },
+    {
+      "equipement": "chauffe-eau",
+      "actions": [
+        "Regler la temperature du chauffe-eau entre 55 et 60C.",
+        "Arreter le chauffe-eau en cas d'absence de plus de 4 jours."
+      ]
+    },
+    {
+      "equipement": "eclairages",
+      "actions": ["Nettoyer les ampoules et les luminaires."]
+    },
+    {
+      "equipement": "isolation",
+      "actions": ["Faire verifier et completer les isolants par un professionnel - tous les 20 ans"]
+    }
+  ],
+
+  "travauxEssentiels": {
+    "montantBas": 9000,
+    "montantHaut": 12000,
+    "travaux": [
+      {
+        "lot": "toiture et combles",
+        "description": "Isolation des combles. Menager imperativement une lame d'air de plus de 2 cm pour la ventilation de la charpente.",
+        "performance": "R = 10 m2.K/W"
+      },
+      {
+        "lot": "chauffage",
+        "description": "Remplacer la chaudiere fioul par une pompe a chaleur air/eau double service chauffage et ECS. Installer des robinets thermostatiques sur les radiateurs. Remplacer la cheminee a foyer ouvert par un insert.",
+        "performance": "SCOP = 4 / Label Flamme Verte"
+      },
+      {
+        "lot": "eau chaude sanitaire",
+        "description": "Remplacer le chauffe-eau par une pompe a chaleur air/eau double service chauffage et ECS.",
+        "performance": "COP = 4"
+      }
+    ]
+  },
+
+  "travauxAEnvisager": {
+    "montantBas": 20000,
+    "montantHaut": 25000,
+    "travaux": [
+      {
+        "lot": "murs",
+        "description": "Isolation des murs par l'exterieur. Si un ravalement de facade est prevu, effectuer une isolation par l'exterieur avec des retours d'isolants au niveau des tableaux des baies quand cela est possible.",
+        "performance": "R = 6 m2.K/W",
+        "avertissement": "travaux pouvant necessiter une autorisation d'urbanisme"
+      },
+      {
+        "lot": "plancher bas",
+        "description": "Isolation du plancher bas en sous-face. Prevoir le calorifugeage des reseaux d'eau lors de l'isolation du plancher bas pour eviter tout risque de gel, car la temperature du vide sanitaire va chuter.",
+        "performance": "R = 4,5 m2.K/W"
+      },
+      {
+        "lot": "portes et fenetres",
+        "description": "Remplacer les fenetres PVC simple vitrage par des fenetres PVC double vitrage a isolation renforcee.",
+        "performance": "Uw = 1,3 W/m2.K, Sw = 0,42"
+      },
+      {
+        "lot": "ventilation",
+        "description": "Installer une VMC hygroreglable type B.",
+        "performance": ""
+      }
+    ]
+  },
+
+  "evolutionPerformance": {
+    "etatActuel": {
+      "consommation": 216,
+      "emissions": 50,
+      "classeEnergie": "D",
+      "classeGES": "E"
+    },
+    "avecTravauxPack1": {
+      "consommation": 124,
+      "emissions": 17,
+      "classeEnergie": "C",
+      "classeGES": "D"
+    },
+    "avecTravauxPack1Et2": {
+      "consommation": 98,
+      "emissions": 10,
+      "classeEnergie": "B",
+      "classeGES": "B"
+    }
+  }
+}
