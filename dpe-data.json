@@ -40,10 +40,10 @@
   },
 
   "performance": {
-    "classeEnergie": "A",
+    "classeEnergie": "C",
     "classeGES": "D",
-    "consommationEnergiePrimaire": 216,
-    "emissionsCO2": 50,
+    "consommationEnergiePrimaire": 230,
+    "emissionsCO2": 60,
     "emissionsCO2Totales": 7569,
     "equivalentKmVoiture": 39222
   },
