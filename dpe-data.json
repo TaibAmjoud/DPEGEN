@@ -9,9 +9,9 @@
   },
 
   "bien": {
-    "adresse": "42 avenue de la Republique, 44000 Nantes",
+    "adresse": "60 avenue de la Republique, 44000 Paris",
     "typeBien": "maison individuelle",
-    "anneeConstruction": 2003,
+    "anneeConstruction": 1999,
     "surfaceHabitable": 150,
     "nombreNiveaux": 2,
     "hauteurSousPlafond": 2.50,
@@ -36,22 +36,22 @@
     "telephone": "07 88 22 33 09",
     "email": "contact@energyco.fr",
     "numeroCertification": "24629623",
-    "organismeCertification": "BUREAU VERITAS",
+    "organismeCertification": "VERITAS",
     "logo": "Energyco-logo.png"
   },
 
   "performance": {
-    "classeEnergie": "F",
-    "classeGES": "D",
-    "consommationEnergiePrimaire": 110,
-    "emissionsCO2": 60,
+    "classeEnergie": "G",
+    "classeGES": "G",
+    "consommationEnergiePrimaire": 200,
+    "emissionsCO2": 70,
     "emissionsCO2Totales": 7569,
     "equivalentKmVoiture": 39222
   },
 
   "couts": {
-    "fourchetteBasse": 2600,
-    "fourchetteHaute": 3500,
+    "fourchetteBasse": 1000,
+    "fourchetteHaute": 500,
     "anneeReference": 2021
   },
 

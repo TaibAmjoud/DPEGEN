@@ -84,6 +84,40 @@ async function generatePDF() {
 
   html = html.replace("<!-- ETIQUETTE_ENERGIE -->", etiquetteHtml);
 
+  // Generate etiquette GES based on classeGES
+  const classeGES = data.performance.classeGES;
+
+  const gesPositions = {
+    A: { top: 28.2905, left: 39.8325 },
+    B: { top: 29.2905, left: 39.8325 },
+    C: { top: 30.3905, left: 39.8325 },
+    D: { top: 31.3905, left: 39.8325 },
+    E: { top: 32.3905, left: 40.2325 },
+    F: { top: 33.3905, left: 40.3325 },
+    G: { top: 34.4505, left: 40.3325 },
+  };
+
+  const gesPos = gesPositions[classeGES] || gesPositions["D"];
+
+  const gesHtml = `
+          <div class="pdf24_01" style="left: ${gesPos.left}em; top: ${gesPos.top}em">
+            <span class="pdf24_53 pdf24_14 pdf24_54">${emissions}</span
+            ><span
+              class="pdf24_55 pdf24_45 pdf24_52"
+              style="word-spacing: 0.0193em"
+              >kg CO₂/m²/an &nbsp;</span
+            >
+          </div>
+          <div style="position: absolute; left: 30.7em; top: 22.2em; width: 16em; z-index: 10;">
+            <img
+              src="assets/SVG/DPE__etiquette GES ${classeGES}.svg"
+              alt="Étiquette énergie GES ${classeGES}"
+              style="width: 100%; height: auto;"
+            />
+          </div>`;
+
+  html = html.replace("<!-- ETIQUETTE_GES -->", gesHtml);
+
   // Write processed HTML to a temp file so relative paths (CSS, images) resolve
   fs.writeFileSync(tempHtmlPath, html, "utf-8");
 
