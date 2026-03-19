@@ -124,17 +124,29 @@ async function generatePDF() {
   const browser = await puppeteer.launch();
   const page = await browser.newPage();
 
+  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 1 });
+  await page.emulateMediaType("print");
+
   const fileUrl = `file:///${tempHtmlPath.replace(/\\/g, "/")}`;
   await page.goto(fileUrl, {
     waitUntil: "networkidle0",
     timeout: 60000,
   });
 
+  await page.addStyleTag({
+    content: `
+      html, body { margin: 0 !important; padding: 0 !important; }
+      .pdf24_02 { margin: 0 !important; padding: 0 !important; }
+      .pdf24_03 { height: 0 !important; overflow: visible !important; margin: 0 !important; padding: 0 !important; }
+      .pdf24_view { font-size: 1em !important; transform: none !important; margin: 0 !important; padding: 0 !important; }
+    `,
+  });
+
   await page.pdf({
     path: outputPath,
-    format: "A4",
+    preferCSSPageSize: true,
     printBackground: true,
-    margin: { top: 0, right: 0, bottom: 0, left: 0 },
+    margin: { top: "0", right: "0", bottom: "0", left: "0" },
   });
 
   await browser.close();

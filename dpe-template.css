@@ -34,10 +34,25 @@
 .pdf24_ie body {
   font-size: 12em;
 }
+@page {
+  size: A4;
+  margin: 0;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+}
 @media print {
   .pdf24_view {
     font-size: 1em;
     transform: scale(1);
+    transform-origin: top left;
+  }
+  .pdf24_02 {
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
   }
 }
 .pdf24_grlink {
