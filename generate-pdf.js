@@ -38,43 +38,43 @@ async function generatePDF() {
   const pos = etiquettePositions[classeEnergie] || etiquettePositions["D"];
 
   const etiquetteHtml = `
-          <div style="position: absolute; left: 3.05em; top: 22.2em; width: 27.75em; z-index: 10;">
+          <div style="position: absolute; left: 4.88em; top: 22em; width: 27.75em; z-index: 10;">
             <img
               src="assets/SVG/DPE__etiquette energie ${classeEnergie}.svg"
               alt="Étiquette énergie ${classeEnergie}"
               style="width: 100%; height: auto;"
             />
           </div>
-          <div class="pdf24_01" style="left: 4.509em; top: ${pos.consommation}em">
+          <div class="pdf24_01" style="left: 6.309em; top: ${pos.consommation}em">
             <span class="pdf24_44 pdf24_45 pdf24_41">consommation &nbsp;</span>
           </div>
-          <div class="pdf24_01" style="left: 4.1345em; top: ${pos.energiePrimaire}em">
+          <div class="pdf24_01" style="left: 6.0345em; top: ${pos.energiePrimaire}em">
             <span
               class="pdf24_46 pdf24_45 pdf24_38"
               style="word-spacing: 0.0029em"
               >(énergie primaire) &nbsp;</span
             >
           </div>
-          <div class="pdf24_01" style="left: 9.2322em; top: ${pos.emissions}em">
+          <div class="pdf24_01" style="left: 11.0322em; top: ${pos.emissions}em">
             <span class="pdf24_44 pdf24_45 pdf24_47">émissions &nbsp;</span>
           </div>
-          <div class="pdf24_01" style="left: 11.1592em; top: ${pos.etoile}em">
+          <div class="pdf24_01" style="left: 13.1092em; top: ${pos.etoile}em">
             <span class="pdf24_48 pdf24_14 pdf24_12">*</span>
           </div>
-          <div class="pdf24_01" style="left: 4.9287em; top: ${pos.valeurs}em">
+          <div class="pdf24_01" style="left: 6.9287em; top: ${pos.valeurs}em">
             <span
               class="pdf24_49 pdf24_14 pdf24_12"
               style="word-spacing: 0.8264em"
               >${consommation} ${emissions} &nbsp;</span
             >
           </div>
-          <div class="pdf24_01" style="left: 4.9055em; top: ${pos.unites}em">
+          <div class="pdf24_01" style="left: 6.9055em; top: ${pos.unites}em">
             <span class="pdf24_44 pdf24_45 pdf24_17">kWh/m</span
             ><sup style="top: -0.1942em"
               ><span class="pdf24_50 pdf24_45 pdf24_12">2</span></sup
             ><span class="pdf24_44 pdf24_45 pdf24_51">/an &nbsp;</span>
           </div>
-          <div class="pdf24_01" style="left: 8.8522em; top: ${pos.unites}em">
+          <div class="pdf24_01" style="left: 10.7522em; top: ${pos.unites}em">
             <span
               class="pdf24_44 pdf24_45 pdf24_52"
               style="word-spacing: 0.0193em"
