@@ -118,6 +118,19 @@ async function generatePDF() {
 
   html = html.replace("<!-- ETIQUETTE_GES -->", gesHtml);
 
+  const isolation = data.isolation.global;
+
+  const isolationPos = `
+          <div style="position: absolute; left: 25.4em; top: 7.8em; width: 21.3em;">
+            <img
+              src="assets/SVG/DPE__PICTO P2 note isolation ${isolation}.svg"
+              alt=""
+              style="width: 100%; height: auto;"
+            />`;
+  
+html = html.replace("<!-- Performance_de_l'isolation -->", isolationPos);
+          
+
   // Write processed HTML to a temp file so relative paths (CSS, images) resolve
   fs.writeFileSync(tempHtmlPath, html, "utf-8");
 
